@@ -16,9 +16,11 @@ BioSample Database の LLM による自動キュレーションを目的とし�
 
 ## 場所
 
-"COCO"
+```
+"COCO宿"
 406-0023 山梨県笛吹市石和町八田489
-[map](https://maps.app.goo.gl/yNGQ8hPqDpdDQDby6)
+https://maps.app.goo.gl/yNGQ8hPqDpdDQDby6
+```
 
 ## 参加者
 
