@@ -16,7 +16,7 @@ BioSample Database の LLM による自動キュレーションを目的とし�
 
 ## 場所
 
-COCO
+"COCO"
 406-0023 山梨県笛吹市石和町八田489
 [map](https://maps.app.goo.gl/yNGQ8hPqDpdDQDby6)
 
