@@ -29,6 +29,7 @@ https://maps.app.goo.gl/yNGQ8hPqDpdDQDby6
 - 池田秀也 (DBCLS)
 - 守屋勇樹 (DBCLS)
 - 片山俊明 (DBCLS)
+- 永積輝 (早稲田大)
 
 ## Acknowledgement
 
